@@ -1,0 +1,9 @@
+{
+  "name": "QuickChat",
+  "short_name": "QuickChat",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#FE2C55",
+  "icons": [{"src": "icon.png","sizes": "512x512","type": "image/png"}]
+}
